@@ -78,3 +78,68 @@ num1 = 5  #'dog'
 num2 = 10 #ant'
 print(f'The sum of {num1} and {num2} is {num1 + num2}')
 
+my_str = 'Hello world'
+print(my_str[:]) # omit both start and stop index
+# stop index does not include itself
+# slicing includes only start index upto stop index
+print(my_str[:7])
+
+print(my_str[3:11:3]) # [start:stop:step] step parameter is optional and extracts only step parameter character
+# lwl output
+
+# to reverse a string blank start and stop index and step parameter set to -1
+animal = 'ant'
+print(animal[::-1])
+
+my_str = 'Hello world'
+uppercase_my_str = my_str.upper()
+print(uppercase_my_str)
+
+lowercase_my_str = my_str.lower()
+print(lowercase_my_str)
+
+my_str = ' hello world '
+trimmed_my_str = my_str.strip()
+print(trimmed_my_str)
+
+my_str = 'hello world'
+replaced_my_str = my_str.replace('world', 'hi')
+print(replaced_my_str)
+
+split_words = my_str.split('llo')
+print(split_words)
+
+my_list = ['hello', 'world', 'hi']
+joined_my_str = ' '.join(my_list)
+print(joined_my_str)
+
+# specified suffix and specific prefix
+
+my_str = 'hello world'
+starts_with_hello = my_str.startswith('hello')
+print(starts_with_hello)
+ends_with_world = my_str.endswith('world')
+print(ends_with_world) # True
+
+
+my_str = 'hello world'
+world_index = my_str.find('world')
+print(world_index)
+world_index = my_str.find('a')
+print(world_index) # -1
+o_count = my_str.count('o')
+print(o_count) # 2
+
+
+my_str = 'hello world'
+capitalized_my_str = my_str.capitalize()
+print(capitalized_my_str) # 1st character capitalize other lower case
+
+is_all_upper = my_str.isupper()
+is_all_lower = my_str.islower()
+print(is_all_upper) # False
+
+
+my_str = 'hello new world'
+title_case_my_str = my_str.title()
+print(title_case_my_str)
